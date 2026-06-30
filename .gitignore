@@ -1,0 +1,10 @@
+# Local QCE configuration. Copy the example file and keep your real path private.
+qq-chat-exporter/qce_auto_login_config.json
+
+# Python cache files.
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Optional local environment files.
+.env

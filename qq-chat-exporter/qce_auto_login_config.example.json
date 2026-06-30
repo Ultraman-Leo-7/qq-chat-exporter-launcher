@@ -1,0 +1,7 @@
+{
+  "bat_path": "C:\\path\\to\\NapCat-Framework-QCE-v5.5.77\\napiLoader.bat",
+  "security_json": "%USERPROFILE%\\.qq-chat-exporter\\security.json",
+  "host": "127.0.0.1",
+  "port": 40653,
+  "port_wait_timeout": 600
+}
